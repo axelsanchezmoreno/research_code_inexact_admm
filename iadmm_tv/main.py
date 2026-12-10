@@ -50,7 +50,7 @@ def main():
 
     inexact_admm(
         image, c,
-        algorithm_number, method_def, alpha, tau, beta, mu
+        algorithm_number, method_def, alpha, tau, beta, mu, 0.99
     )
 
 if __name__ == '__main__':
