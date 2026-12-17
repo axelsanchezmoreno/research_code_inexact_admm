@@ -7,7 +7,7 @@ def data(image_name):
     image_path = f"images/{image_name}.png"
 
     with Image.open(image_path) as image_file:
-        image = np.asarray(image_file.convert("L"), dtype=float)
+        image = np.asarray(image_file.convert("L"), dtype=float) / 255.0
 
     m, n = image.shape
     print(f"Image shape: {image.shape}")
